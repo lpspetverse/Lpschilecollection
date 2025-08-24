@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checklist - LPS</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header>
+  <h1 class="es">Mi colección de LPS</h1>
+  <h1 class="en" style="display:none;">My LPS Collection</h1>
+
+  <nav>
+    <a href="index.html" class="es">Presentación</a>
+    <a href="index.html" class="en" style="display:none;">Home</a>
+
+    <a href="coleccion.html" class="es">Mi colección</a>
+    <a href="coleccion.html" class="en" style="display:none;">My Collection</a>
+
+    <a href="checklist.html" class="es">Checklist</a>
+    <a href="checklist.html" class="en" style="display:none;">Checklist</a>
+
+    <a href="wishlist.html" class="es">Wishlist</a>
+    <a href="wishlist.html" class="en" style="display:none;">Wishlist</a>
+
+    <a href="intercambio.html" class="es">Intercambio</a>
+    <a href="intercambio.html" class="en" style="display:none;">Trade</a>
+  </nav>
+  <button class="lang-btn" onclick="toggleLang()">English</button>
+</header>
+
+<main>
+  <h2 class="es">Checklist de Mi Colección</h2>
+  <h2 class="en" style="display:none;">My Collection Checklist</h2>
+
+  <div id="checklist-container" class="intercambio-container">
+
+    <!-- Generaciones 1 a 7 -->
+    <div class="intercambio-column" id="checklist-gen1">
+      <h3 class="es">Generación 1</h3>
+      <h3 class="en" style="display:none;">Generation 1</h3>
+      <div class="form-container">
+        <input type="text" class="item-input" placeholder="Nombre" data-placeholder-es="Nombre" data-placeholder-en="Name">
+        <button class="submit-btn" data-text-es="Agregar" data-text-en="Add">Agregar</button>
+      </div>
+      <ul></ul>
+    </div>
+
+    <!-- Repetir para las generaciones 2 a 7 -->
+    <div class="intercambio-column" id="checklist-gen2">
+      <h3 class="es">Generación 2</h3>
+      <h3 class="en" style="display:none;">Generation 2</h3>
+      <div class="form-container">
+        <input type="text" class="item-input" placeholder="Nombre" data-placeholder-es="Nombre" data-placeholder-en="Name">
+        <button class="submit-btn" data-text-es="Agregar" data-text-en="Add">Agregar</button>
+      </div>
+      <ul></ul>
+    </div>
+
+    <div class="intercambio-column" id="checklist-gen3">
+      <h3 class="es">Generación 3</h3>
+      <h3 class="en" style="display:none;">Generation 3</h3>
+      <div class="form-container">
+        <input type="text" class="item-input" placeholder="Nombre" data-placeholder-es="Nombre" data-placeholder-en="Name">
+        <button class="submit-btn" data-text-es="Agregar" data-text-en="Add">Agregar</button>
+      </div>
+      <ul></ul>
+    </div>
+
+    <div class="intercambio-column" id="checklist-gen4">
+      <h3 class="es">Generación 4</h3>
+      <h3 class="en" style="display:none;">Generation 4</h3>
+      <div class="form-container">
+        <input type="text" class="item-input" placeholder="Nombre" data-placeholder-es="Nombre" data-placeholder-en="Name">
+        <button class="submit-btn" data-text-es="Agregar" data-text-en="Add">Agregar</button>
+      </div>
+      <ul></ul>
+    </div>
+
+    <div class="intercambio-column" id="checklist-gen5">
+      <h3 class="es">Generación 5</h3>
+      <h3 class="en" style="display:none;">Generation 5</h3>
+      <div class="form-container">
+        <input type="text" class="item-input" placeholder="Nombre" data-placeholder-es="Nombre" data-placeholder-en="Name">
+        <button class="submit-btn" data-text-es="Agregar" data-text-en="Add">Agregar</button>
+      </div>
+      <ul></ul>
+    </div>
+
+    <div class="intercambio-column" id="checklist-gen6">
+      <h3 class="es">Generación 6</h3>
+      <h3 class="en" style="display:none;">Generation 6</h3>
+      <div class="form-container">
+        <input type="text" class="item-input" placeholder="Nombre" data-placeholder-es="Nombre" data-placeholder-en="Name">
+        <button class="submit-btn" data-text-es="Agregar" data-text-en="Add">Agregar</button>
+      </div>
+      <ul></ul>
+    </div>
+
+    <div class="intercambio-column" id="checklist-gen7">
+      <h3 class="es">Generación 7</h3>
+      <h3 class="en" style="display:none;">Generation 7</h3>
+      <div class="form-container">
+        <input type="text" class="item-input" placeholder="Nombre" data-placeholder-es="Nombre" data-placeholder-en="Name">
+        <button class="submit-btn" data-text-es="Agregar" data-text-en="Add">Agregar</button>
+      </div>
+      <ul></ul>
+    </div>
+
+    <!-- Extras -->
+    <div class="intercambio-column" id="checklist-extras">
+      <h3 class="es">Extras</h3>
+      <h3 class="en" style="display:none;">Extras</h3>
+      <div class="form-container">
+        <input type="text" class="item-input" placeholder="Nombre" data-placeholder-es="Nombre" data-placeholder-en="Name">
+        <button class="submit-btn" data-text-es="Agregar" data-text-en="Add">Agregar</button>
+      </div>
+      <ul></ul>
+    </div>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-bottom">
+    <p class="es">Página creada para uso personal - 2025</p>
+    <p class="en" style="display:none;">Page created for personal use - 2025</p>
+  </div>
+</footer>
+
+<script src="checklist.js"></script>
+<script>
+function toggleLang() {
+  const esElems = document.querySelectorAll('.es');
+  const enElems = document.querySelectorAll('.en');
+  const isSpanish = esElems[0].style.display !== 'none';
+
+  if(isSpanish){
+    esElems.forEach(el => el.style.display = 'none');
+    enElems.forEach(el => el.style.display = 'inline-block');
+    document.querySelector('.lang-btn').textContent = 'Español';
+  } else {
+    esElems.forEach(el => el.style.display = 'inline-block');
+    enElems.forEach(el => el.style.display = 'none');
+    document.querySelector('.lang-btn').textContent = 'English';
+  }
+
+  // Cambiar placeholders y botones
+  const inputs = document.querySelectorAll('.item-input');
+  const buttons = document.querySelectorAll('.submit-btn');
+  inputs.forEach(input => {
+    input.placeholder = isSpanish ? input.dataset.placeholder_en : input.dataset.placeholder_es;
+  });
+  buttons.forEach(btn => {
+    btn.textContent = isSpanish ? btn.dataset.text_en : btn.dataset.text_es;
+  });
+}
+</script>
+
+</body>
+</html>
+ 

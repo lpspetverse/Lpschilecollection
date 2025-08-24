@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Presentación - LPS</title>
+<link rel="stylesheet" href="estilo.css">
+<style>
+  /* Estilo del botón de Instagram */
+  .instagram-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin: 20px auto;
+  }
+
+  .instagram-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+
+  .instagram-btn i {
+    font-size: 20px;
+  }
+
+  .instagram-container {
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Mi colección de LPS</h1>
+  <nav>
+    <a href="index.html" class="es">Presentación</a>
+    <a href="index.html" class="en" style="display:none;">Home</a>
+
+    <a href="coleccion.html" class="es">Mi colección</a>
+    <a href="coleccion.html" class="en" style="display:none;">My Collection</a>
+
+    <a href="checklist.html" class="es">Checklist</a>
+    <a href="checklist.html" class="en" style="display:none;">Checklist</a>
+
+    <a href="wishlist.html" class="es">Wishlist</a>
+    <a href="wishlist.html" class="en" style="display:none;">Wishlist</a>
+
+    <a href="intercambio.html" class="es">Intercambio</a>
+    <a href="intercambio.html" class="en" style="display:none;">Trade</a>
+  </nav>
+  <button class="lang-btn" onclick="toggleLang()">English</button>
+</header>
+
+<main>
+  <h2 class="es elegant-title">Bienvenido a mi colección de Littlest Pet Shop</h2>
+  <h2 class="en elegant-title" style="display:none;">Welcome to my Littlest Pet Shop collection</h2>
+
+  <div class="intro-text es">
+    <p>¡Hola! Soy <strong>María</strong>, tengo <strong>27 años</strong> y soy de <strong>Chile</strong>. Este es mi blog personal de Littlest Pet Shop.</p>
+    <p>Aquí podrás explorar toda mi colección de figuras y merchandising, tanto nuevas como usadas (NIB & not NIB), que comencé a reunir desde 2005.</p>
+    <p>Te invito a seguir mi viaje LPS, descubrir mis piezas favoritas y apoyar mi pasión por estas adorables figuras.</p>
+    <p>¡Espero que disfrutes la colección tanto como yo!</p>
+  </div>
+
+  <div class="intro-text en" style="display:none;">
+    <p>Hi! I’m <strong>María</strong>, I’m <strong>27 years old</strong> and I’m from <strong>Chile</strong>. This is my personal Littlest Pet Shop blog.</p>
+    <p>Here you can explore my entire collection of figures and merchandise, both new and used (NIB & not NIB), which I started collecting back in 2005.</p>
+    <p>Follow my LPS journey, discover my favorite pieces, and support my passion for these adorable figures.</p>
+    <p>I hope you enjoy the collection as much as I do!</p>
+  </div>
+</main>
+
+
+<!-- Invitación a seguir en Instagram -->
+<div class="instagram-container" style="text-align:center; margin: 30px 0;">
+  <p class="es" style="font-weight:bold; margin-bottom:10px;">¡Sígueme en Instagram para ver más de mi colección!</p>
+  <p class="en" style="display:none; font-weight:bold; margin-bottom:10px;">Follow me on Instagram to see more of my collection!</p>
+  <a href="https://www.instagram.com/lpschilecollection/" target="_blank" class="instagram-btn">
+    <i class="fab fa-instagram"></i> Instagram
+  </a>
+</div>
+
+<footer class="footer">
+  <div class="footer-bottom">
+    <p class="es">Página creada para uso personal - 2025</p>
+    <p class="en" style="display:none;">Page created for personal use - 2025</p>
+  </div>
+</footer>
+
+<!-- Iconos de Font Awesome para Instagram -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<script src="script.js"></script>
+</body>
+</html>
+
+

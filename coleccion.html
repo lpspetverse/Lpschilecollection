@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Colección - LPS</title>
+<link rel="stylesheet" href="estilo.css">
+<style>
+.collection-item img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 8px;
+    margin-right: 15px;
+    background-color: transparent;
+    display: block;
+}
+.delete-btn {
+    background-color: #e74c3c;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.upload-btn, .submit-btn {
+    background-color: #e74c3c;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+.form-container input {
+    margin: 5px 0;
+    padding: 5px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1 class="es">Mi colección de LPS</h1>
+  <h1 class="en" style="display:none;">My LPS Collection</h1>
+
+  <nav>
+    <a href="index.html" class="es">Presentación</a>
+    <a href="index.html" class="en" style="display:none;">Home</a>
+
+    <a href="coleccion.html" class="es">Mi colección</a>
+    <a href="coleccion.html" class="en" style="display:none;">My Collection</a>
+
+    <a href="checklist.html" class="es">Checklist</a>
+    <a href="checklist.html" class="en" style="display:none;">Checklist</a>
+
+    <a href="wishlist.html" class="es">Wishlist</a>
+    <a href="wishlist.html" class="en" style="display:none;">Wishlist</a>
+
+    <a href="intercambio.html" class="es">Intercambio</a>
+    <a href="intercambio.html" class="en" style="display:none;">Trade</a>
+  </nav>
+  <button class="lang-btn" onclick="toggleLang()">English</button>
+</header>
+
+<main>
+  <h2 class="es elegant-title">Mi colección completa</h2>
+  <h2 class="en elegant-title" style="display:none;">My Full Collection</h2>
+
+<!-- Peluches -->
+<section id="peluches">
+  <h3 class="es">Peluches</h3>
+  <h3 class="en" style="display:none;">Plushies</h3>
+
+  <button class="upload-btn" data-section="peluches-container" data-text-es="Subir Imagen" data-text-en="Upload Image">Subir Imagen</button>
+  <input type="file" class="file-input" data-section="peluches-container" accept="image/*" style="display:none">
+
+  <div class="form-container" data-section="peluches-container" style="display:none;">
+    <input type="text" class="nombre" placeholder="Nombre" data-placeholder-es="Nombre" data-placeholder-en="Name">
+    <input type="text" class="generacion" placeholder="Generación" data-placeholder-es="Generación" data-placeholder-en="Generation">
+    <input type="text" class="anio" placeholder="Año" data-placeholder-es="Año" data-placeholder-en="Year">
+    <input type="password" class="password" placeholder="Contraseña" data-placeholder-es="Contraseña" data-placeholder-en="Password">
+    <button class="submit-btn" data-section="peluches-container" data-text-es="Agregar" data-text-en="Add">Agregar</button>
+  </div>
+
+  <div class="collection-container" id="peluches-container">
+    <div class="collection-item">
+      <img src="img/cow.jpg" alt="Cow">
+      <div class="item-info">
+        <h4>Cow</h4>
+        <p>Generación 7</p>
+        <p>2025</p>
+      </div>
+      <button class="delete-btn" data-section="peluches-container" data-index="0" data-text-es="Eliminar" data-text-en="Delete">Eliminar</button>
+    </div>
+    <div class="collection-item">
+      <img src="img/chihuahua.png" alt="Chihuahua">
+      <div class="item-info">
+        <h4>Chihuahua #183</h4>
+        <p>Generación 1</p>
+        <p>2023</p>
+      </div>
+      <button class="delete-btn" data-section="peluches-container" data-index="1" data-text-es="Eliminar" data-text-en="Delete">Eliminar</button>
+    </div>
+  </div>
+</section>
+
+<!-- Figuras -->
+<section id="figuras-section">
+  <h3 class="es">Figuras</h3>
+  <h3 class="en" style="display:none;">Figures</h3>
+
+  <!-- Figuras Estándar -->
+  <section id="figuras-estandar-section">
+    <h4 class="es">Figuras Estándar</h4>
+    <h4 class="en" style="display:none;">Standard</h4>
+    <button class="upload-btn" data-section="figuras-estandar" data-text-es="Subir Imagen" data-text-en="Upload Image">Subir Imagen</button>
+    <input type="file" class="file-input" data-section="figuras-estandar" accept="image/*" style="display:none">
+    <div class="form-container" data-section="figuras-estandar" style="display:none;">
+      <input type="text" class="nombre" placeholder="Nombre" data-placeholder-es="Nombre" data-placeholder-en="Name">
+      <input type="text" class="generacion" placeholder="Generación" data-placeholder-es="Generación" data-placeholder-en="Generation">
+      <input type="text" class="anio" placeholder="Año" data-placeholder-es="Año" data-placeholder-en="Year">
+      <input type="password" class="password" placeholder="Contraseña" data-placeholder-es="Contraseña" data-placeholder-en="Password">
+      <button class="submit-btn" data-section="figuras-estandar" data-text-es="Agregar" data-text-en="Add">Agregar</button>
+    </div>
+    <div class="collection-container" id="figuras-estandar"></div>
+  </section>
+
+  <!-- Figuras Jumbo -->
+  <section id="figuras-jumbo-section">
+    <h4 class="es">Figuras Jumbo</h4>
+    <h4 class="en" style="display:none;">Jumbo</h4>
+    <button class="upload-btn" data-section="figuras-jumbo" data-text-es="Subir Imagen" data-text-en="Upload Image">Subir Imagen</button>
+    <input type="file" class="file-input" data-section="figuras-jumbo" accept="image/*" style="display:none">
+    <div class="form-container" data-section="figuras-jumbo" style="display:none;">
+      <input type="text" class="nombre" placeholder="Nombre" data-placeholder-es="Nombre" data-placeholder-en="Name">
+      <input type="text" class="generacion" placeholder="Generación" data-placeholder-es="Generación" data-placeholder-en="Generation">
+      <input type="text" class="anio" placeholder="Año" data-placeholder-es="Año" data-placeholder-en="Year">
+      <input type="password" class="password" placeholder="Contraseña" data-placeholder-es="Contraseña" data-placeholder-en="Password">
+      <button class="submit-btn" data-section="figuras-jumbo" data-text-es="Agregar" data-text-en="Add">Agregar</button>
+    </div>
+    <div class="collection-container" id="figuras-jumbo"></div>
+  </section>
+
+  <!-- Figuras Teeniest Tiniest -->
+  <section id="figuras-ttt-section">
+    <h4 class="es">Teeniest Tiniest</h4>
+    <h4 class="en" style="display:none;">Teeniest Tiniest</h4>
+    <button class="upload-btn" data-section="figuras-ttt" data-text-es="Subir Imagen" data-text-en="Upload Image">Subir Imagen</button>
+    <input type="file" class="file-input" data-section="figuras-ttt" accept="image/*" style="display:none">
+    <div class="form-container" data-section="figuras-ttt" style="display:none;">
+      <input type="text" class="nombre" placeholder="Nombre" data-placeholder-es="Nombre" data-placeholder-en="Name">
+      <input type="text" class="generacion" placeholder="Generación" data-placeholder-es="Generación" data-placeholder-en="Generation">
+      <input type="text" class="anio" placeholder="Año" data-placeholder-es="Año" data-placeholder-en="Year">
+      <input type="password" class="password" placeholder="Contraseña" data-placeholder-es="Contraseña" data-placeholder-en="Password">
+      <button class="submit-btn" data-section="figuras-ttt" data-text-es="Agregar" data-text-en="Add">Agregar</button>
+    </div>
+    <div class="collection-container" id="figuras-ttt"></div>
+  </section>
+</section>
+
+<!-- Merchandise -->
+<section id="merchandise-section">
+  <h3 class="es">Merchandise</h3>
+  <h3 class="en" style="display:none;">Merchandise</h3>
+
+  <button class="upload-btn" data-section="merchandise-container" data-text-es="Subir Imagen" data-text-en="Upload Image">Subir Imagen</button>
+  <input type="file" class="file-input" data-section="merchandise-container" accept="image/*" style="display:none">
+
+  <div class="form-container" data-section="merchandise-container" style="display:none;">
+    <input type="text" class="nombre" placeholder="Nombre" data-placeholder-es="Nombre" data-placeholder-en="Name">
+    <input type="text" class="generacion" placeholder="Generación" data-placeholder-es="Generación" data-placeholder-en="Generation">
+    <input type="text" class="anio" placeholder="Año" data-placeholder-es="Año" data-placeholder-en="Year">
+    <input type="password" class="password" placeholder="Contraseña" data-placeholder-es="Contraseña" data-placeholder-en="Password">
+    <button class="submit-btn" data-section="merchandise-container" data-text-es="Agregar" data-text-en="Add">Agregar</button>
+  </div>
+  <div class="collection-container" id="merchandise-container"></div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-bottom">
+    <p class="es">Página creada para uso personal - 2025</p>
+    <p class="en" style="display:none;">Page created for personal use - 2025</p>
+  </div>
+</footer>
+
+<script src="coleccion.js"></script>
+<script>
+function toggleLang() {
+  const esElems = document.querySelectorAll('.es');
+  const enElems = document.querySelectorAll('.en');
+  const isSpanish = esElems[0].style.display !== 'none';
+
+  if(isSpanish){
+    esElems.forEach(el => el.style.display = 'none');
+    enElems.forEach(el => el.style.display = 'inline-block');
+    document.querySelector('.lang-btn').textContent = 'Español';
+  } else {
+    esElems.forEach(el => el.style.display = 'inline-block');
+    enElems.forEach(el => el.style.display = 'none');
+    document.querySelector('.lang-btn').textContent = 'English';
+  }
+
+  // Cambiar placeholders y botones
+  const inputs = document.querySelectorAll('input');
+  const buttons = document.querySelectorAll('button');
+  inputs.forEach(input => {
+    if(input.dataset.placeholderEs) input.placeholder = isSpanish ? input.dataset.placeholder_en : input.dataset.placeholder_es;
+  });
+  buttons.forEach(btn => {
+    if(btn.dataset.textEs) btn.textContent = isSpanish ? btn.dataset.text_en : btn.dataset.text_es;
+  });
+}
+</script>
+
+</body>
+</html>
